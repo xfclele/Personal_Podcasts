@@ -200,5 +200,16 @@
             type="audio/mp4"/>
     </item>
 
+<item>
+        <title>20261127</title>
+        <description>20261127</description>
+        <pubDate>Fri, 27 Nov 2026 00:00:00 +1200</pubDate>
+        <guid>20261127</guid>
+        <enclosure 
+            url="https://xfclele.github.io/Personal_Podcasts/audio/20261127.m4a"
+            length="0"
+            type="audio/mp4"/>
+    </item>
+     
 </channel>
 </rss>
